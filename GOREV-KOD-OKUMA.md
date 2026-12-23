@@ -224,7 +224,7 @@ Siteyi düzeltmeden önce aşağıdaki testleri yap ve sonucu yaz:
 
 **1. En çok zorlandığın hata hangisiydi? Neden?**
 
-- CSS hatalarında zorlandığım oldu. Özellikle `position: absolute` ve `position: relative` özelliklerinin birbirleriyle olan bağlantısını bilmiyordum. Bu yüzden konuyu hatayı bulmakta zorlandım.
+- CSS hatalarında zorlandığım oldu. Özellikle `position: absolute` ve `position: relative` özelliklerinin birbirleriyle olan bağlantısını bilmiyordum. Bu yüzden hatayı bulmakta zorlandım.
 
 **2. Geliştirici Araçları’nın hangi sekmesi sana en çok yardım etti? Bir örnek ver.**
 
