@@ -1,0 +1,542 @@
+/* ---------- DEĞİŞKENLER ---------- */
+:root {
+  --color-primary: #722F45;       /* Bordo */
+  --color-secondary: #66745B;     /* Yağ yeşili */
+
+  /* Arka plan renkleri */
+  --color-bg: #E8E2D8;    /* Kırık beyaz */
+  --color-bg-alt: #F7F5F0;       /* Açık krem */
+
+  /* Yazı renkleri */
+  --color-text: #292827;          /* Antrasit */
+
+  /* Yardımcı renkler */
+  --color-muted: #D4C6C1;         /* Pudra */
+  --font-heading: 'Cormorant Garamond', serif;
+  --font-body: 'Poppins', sans-serif;
+  --radius: 14px;
+  --color-shadow: rgba(41, 40, 39, 0.15);
+}
+
+/* ---------- RESET ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ---------- GENEL ---------- */
+body {
+  font-family: var(--font-body);
+  color: var(--color-muted);
+  background-color: var(--color-bg);
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: 90%;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 90px 0;
+}
+
+.section-alt {
+  background-color: var(--color-bg-alt);
+}
+
+.section-title {
+  font-family: var(--font-heading);
+  font-size: 2.4rem;
+  margin-bottom: 12px;
+  color: var(--color-primary);
+}
+
+.section-desc {
+  color: var(--color-text);
+  margin-bottom: 48px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 999px;
+  font-weight: 600;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-bg-alt);
+  border: 2px solid var(--color-primary);
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-muted);
+}
+
+.btn-outline {
+  color: var(--color-bg-alt);
+  background-color: var(--color-text);
+}
+
+.btn-outline:hover {
+  background-color: var(--color-muted);
+}
+
+/* ---------- HEADER ---------- */
+.site-header {
+  background-color:#91a285;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+  top: 0;
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+}
+
+.header-inner img{
+  width: 70px;
+  height: 70px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+}
+
+
+.logo span{
+  color: var(--color-muted);
+  font-weight:bold;
+}
+
+.logo strong {
+  color: var(--color-primary);
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+  align-items: center;
+}
+
+.nav-links a {
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+.nav-links a:hover {
+  color: var(--color-primary);
+}
+
+.nav-links .nav-cta {
+  background-color: var(--color-primary);
+  color: var(--color-bg-alt);
+  padding: 8px 18px;
+  border-radius: 999px;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  background: url("img/clay-bg.jpg") center / cover no-repeat;
+  color: var(--color-bg-alt);
+  padding: 140px 0;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-size: 0.85rem;
+  color: var(--color-text);
+  margin-bottom: 16px;
+  font-weight: 800;
+}
+
+.hero-title {
+  font-family: var(--font-heading);
+  font-size: 3.6rem;
+  line-height: 1.15;
+  margin-bottom: 20px;
+  color: var(--color-text);
+}
+
+.hero-text {
+  max-width: 560px;
+  font-size: 1.2rem;
+  font-weight: 500;
+  opacity: 0.9;
+  margin-bottom: 36px;
+  color: var(--color-bg-alt);
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* ---------- HİZMETLER ---------- */
+.services {
+  display: grid;
+  grid-template-columns: repeat(3 1fr);
+  gap: 24px;
+}
+
+.service-card {
+  background-color: var(--color-bg-alt);
+  padding: 32px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border-top: 4px solid var(--color-primary);
+}
+
+.service-number {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: bold;
+  color: var(--color-primary);
+}
+
+.service-card h3 {
+  margin: 8px 0;
+  color: var(--color-text)
+}
+
+.service-card p{
+  color: var(--color-text);
+}
+
+/* ---------- ÜRÜNLER ---------- */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.product-card {
+  position: relative;
+  background-color: var(--color-muted);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.product-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background-color: var(--color-primary);
+  color: var(--color-muted);
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.product-body {
+  padding: 20px 22px 24px;
+}
+
+.product-body h3{
+color: var(--color-text);
+}
+
+.product-body p {
+  color: var(--color-text);
+  font-size: 0.95rem;
+}
+
+.product-body .price {
+  margin-top: 12px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+
+/* ---------- SÜREÇ ---------- */
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  list-style: none;
+  counter-reset: adim;
+}
+
+.steps img{
+  display: flex;
+  align-items: center;
+  width: 80%;
+}
+
+.steps li {
+  counter-increment: adim;
+  padding: 28px 24px;
+  background-color:#95a38a;
+}
+
+.steps h3, p{
+  color: var(--color-text);
+}
+
+.steps li::before {
+  content: counter(adim);
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  color: var(--color-muted);
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* ---------- YORUMLAR ---------- */
+.reviews {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.review {
+  background-color: var(--color-bg-alt);
+  padding: 28px;
+  border-radius: var(--radius);
+  border-left: 5px solid #b07a45;
+  font-style: italic;
+}
+
+.review img{
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+.review cite {
+  display: block;
+  margin-top: 14px;
+  font-style: normal;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+/* ---------- İLETİŞİM ---------- */
+.contact-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.contact-form {
+  background-color: var(--color-bg-alt);
+  padding: 32px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.form-row {
+  color: var(--color-text);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 20px;
+  border: none;
+}
+
+.form-row label,
+.form-row legend {
+  font-weight: 600;
+}
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+  padding: 12px 14px;
+  border: 1px solid #d8cbbb;
+  border-radius: 10px;
+  font: inherit;
+}
+
+.form-row input:focus,
+.form-row select:focus,
+.form-row textarea:focus {
+  outline: 2px solid var(--color-primary);
+  border-color: transparent;
+}
+
+.radio input {
+  accent-color: var(--color-primary);
+}
+
+.radio {
+  font-weight: 400 !important;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.contact-info h2 {
+  font-family: var(--font-heading);
+  color: var(--color-text);
+  margin-bottom: 14px;
+}
+
+.hours {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 36px;
+  background-color: var(--color-secondary);
+}
+
+.hours th,
+.hours td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #a8c6ac;
+  color: var(--color-bg-alt);
+}
+
+.hours th {
+  background-color: var(--color-primary);
+  color: var(--color-bg-alt);
+}
+
+address {
+  color: #292827;
+  font-style: normal;
+  line-height: 1.9;
+}
+
+address a {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+/* ---------- FOOTER ---------- */
+.site-footer {
+  background-color:#91a285;
+  color: #d8cbbb;
+  padding: 48px 0;
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.footer-logo {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  color: var(--color-muted);
+  font-weight: bold;
+}
+
+.footer-logo strong{
+  color: var(--color-primary);
+}
+
+.copyright {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  font-size: 0.85rem;
+  opacity: 0.7;
+  font-weight: 500;
+  color: var(--color-text);
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px) {
+  .product-grid,
+  .services,
+  .reviews {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .header-inner {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .nav-links {
+    gap: 14px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 0.9rem;
+  }
+
+  .hero {
+    padding: 90px 0;
+  }
+
+  .hero-title {
+    font-size: 2.4rem;
+  }
+
+  .product-grid,
+  .services,
+  .reviews,
+  .steps {
+    grid-template-columns: 1fr;
+  }
+}
